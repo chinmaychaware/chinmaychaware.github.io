@@ -1,0 +1,244 @@
+{
+  "education": [
+    {
+      "degree": "Bachelor-Honours of Design in Interior Architecture",
+      "institution": "Swinburne University of Technology",
+      "period": "2023 – 2026",
+      "note": "GPA 3.9"
+    },
+    {
+      "degree": "Highschool + Foundation in Design",
+      "institution": "UPH College, Tangerang, Indonesia",
+      "period": "2021 – 2023",
+      "note": ""
+    }
+  ],
+  "awards": [
+    {
+      "title": "GradX 2026 Excellence Award",
+      "detail": "Interior Architecture · Swinburne SoDA (2026)"
+    },
+    {
+      "title": "Austaron Design Concept Awards",
+      "detail": "Melbourne (2026), CERA"
+    },
+    {
+      "title": "UPH College Awards",
+      "detail": "Best Student in Foundation in Design (2023) · Student of the Year (2021, 2022) · Academic Excellence (2021, 2022, 2023)"
+    }
+  ],
+  "languages": ["English", "Bahasa Indonesia"],
+  "experience": [
+    {
+      "org": "Hindley & Co",
+      "role": "Marketing Part-Time Staff and Interior Architecture Intern",
+      "location": "West Melbourne",
+      "period": "3 months, 2026"
+    },
+    {
+      "org": "@kenzozozoy",
+      "role": "Content Creator",
+      "location": "Instagram & TikTok",
+      "period": "2024 – present"
+    },
+    {
+      "org": "The Brownbill Effects",
+      "role": "Marketing, SoDA Accelerator Program",
+      "location": "Swinburne",
+      "period": "2025"
+    },
+    {
+      "org": "Parliament of Victoria",
+      "role": "Graphic Designer, Learning Media Project, SoDA Accelerator Program",
+      "location": "Swinburne",
+      "period": "2025"
+    },
+    {
+      "org": "Estela Studio",
+      "role": "Graphic Freelance Designer",
+      "location": "Melbourne",
+      "period": "2024"
+    },
+    {
+      "org": "SAVA Associates",
+      "role": "Interior Architecture Intern",
+      "location": "Jakarta, Indonesia",
+      "period": "2 weeks, 2023"
+    }
+  ],
+  "leadership": [
+    {
+      "org": "Planetshakers",
+      "role": "Photographer & Media, Church volunteer",
+      "period": "2024 – present"
+    },
+    {
+      "org": "PPIA Swinburne",
+      "role": "Secretary & Design Supervisor, University club",
+      "period": "2023 – 2024"
+    },
+    {
+      "org": "UPH College Student Council",
+      "role": "Head of Academic Excellence, Tangerang, Indonesia",
+      "period": "2022 – 2023"
+    }
+  ],
+  "skills": [
+    {
+      "key": "design",
+      "group": "Design software",
+      "tools": [
+        { "name": "Rhinoceros 8", "usage": "3D modelling & form-finding", "logo": "/assets/logos/rhino.png", "cls": "full" },
+        { "name": "Autodesk Revit", "usage": "BIM models, plans & documentation", "logo": "/assets/logos/revit.svg", "cls": "" },
+        { "name": "Grasshopper", "usage": "parametric & ESD design scripts", "logo": "/assets/logos/grasshopper.png", "cls": "full" },
+        { "name": "SketchUp Pro", "usage": "quick massing & interior models", "logo": "/assets/logos/sketchup.png", "cls": "" },
+        { "name": "D5 Render", "usage": "real-time rendering", "logo": "/assets/logos/d5.png", "cls": "full" },
+        { "name": "Enscape", "usage": "live renders & walk-throughs", "logo": "/assets/logos/enscape.svg", "cls": "full" },
+        { "name": "V-Ray", "usage": "photoreal rendering", "logo": "/assets/logos/vray.png", "cls": "full" },
+        { "name": "Figma", "usage": "layouts, boards & prototypes", "logo": "/assets/logos/figma.svg", "cls": "tall" }
+      ]
+    },
+    {
+      "key": "creative",
+      "group": "Creative & content",
+      "tools": [
+        { "name": "Adobe Photoshop", "usage": "render post-production & graphics", "logo": "/assets/logos/ps.svg", "cls": "full" },
+        { "name": "Adobe Illustrator", "usage": "branding, logos & diagrams", "logo": "/assets/logos/ai.svg", "cls": "full" },
+        { "name": "Adobe InDesign", "usage": "portfolios, posters & layouts", "logo": "/assets/logos/id.svg", "cls": "full" },
+        { "name": "Lightroom Classic", "usage": "photo editing & colour grading", "logo": "/assets/logos/lrc.svg", "cls": "full" },
+        { "name": "Adobe After Effects", "usage": "motion graphics & animation", "logo": "/assets/logos/ae.svg", "cls": "full" },
+        { "name": "CapCut Pro", "usage": "short-form video editing", "logo": "/assets/logos/capcut.svg", "cls": "full" },
+        { "name": "Canva", "usage": "quick social graphics & decks", "logo": "/assets/logos/canva.png", "cls": "full" },
+        { "name": "Camera", "usage": "interior, event & brand photography", "svg": "camera", "cls": "" },
+        { "name": "DJI Osmo", "usage": "filming content on the go", "logo": "/assets/logos/dji.svg", "cls": "wide" }
+      ]
+    },
+    {
+      "key": "ai",
+      "group": "AI tools",
+      "tools": [
+        { "name": "ChatGPT", "usage": "research, briefs, copy & brainstorming", "logo": "/assets/logos/chatgpt.svg", "cls": "full" },
+        { "name": "Claude", "usage": "building sites, writing & design workflows", "logo": "/assets/logos/claude.svg", "cls": "claude" }
+      ]
+    },
+    {
+      "key": "marketing",
+      "group": "Marketing",
+      "tools": [
+        { "name": "Wix", "usage": "website building & updates", "logo": "/assets/logos/wix.svg", "cls": "wide" },
+        { "name": "Slack", "usage": "team communication", "logo": "/assets/logos/slack.svg", "cls": "" },
+        { "name": "Microsoft Excel", "usage": "content tracking & analytics", "logo": "/assets/logos/excel.svg", "cls": "" },
+        { "name": "Microsoft Word", "usage": "briefs, scripts & reports", "logo": "/assets/logos/word.svg", "cls": "" },
+        { "name": "Microsoft PowerPoint", "usage": "pitch decks & presentations", "logo": "/assets/logos/powerpoint.svg", "cls": "" }
+      ],
+      "tags": [
+        "Web design",
+        "Content creator",
+        "Content calendars",
+        "EDM / email",
+        "Brand shoots",
+        "Community management",
+        "Analytics"
+      ]
+    }
+  ],
+  "drawerFolders": [
+    {
+      "key": "awards",
+      "name": "Awards",
+      "tone": "maroon",
+      "items": [
+        {
+          "type": "achievement",
+          "org": "Swinburne SoDA",
+          "title": "GradX 2026 Excellence Award · Interior Architecture",
+          "date": "Melbourne · 2026",
+          "extra": "Awarded to the top Interior Architecture student who demonstrates Swinburne values and consistent high academic performance.",
+          "image": "/assets/hi/gradx-award.jpg"
+        },
+        {
+          "type": "achievement",
+          "org": "Austaron Design Concept Awards",
+          "title": "Award winner · CERA, Concept Design",
+          "date": "Melbourne · 2026"
+        },
+        {
+          "type": "achievement",
+          "org": "UPH College Awards",
+          "title": "Best Student in Foundation in Design",
+          "date": "Tangerang · 2023"
+        },
+        {
+          "type": "achievement",
+          "org": "UPH College Awards",
+          "title": "Student of the Year (First & Second Year)",
+          "date": "Tangerang · 2021, 2022"
+        },
+        {
+          "type": "achievement",
+          "org": "UPH College Awards",
+          "title": "Academic Excellence",
+          "date": "Tangerang · 2021, 2022, 2023"
+        }
+      ]
+    },
+    {
+      "key": "sports",
+      "name": "Sports",
+      "tone": "gold",
+      "items": [
+        {
+          "type": "finisher",
+          "org": "Run Melbourne by ASICS",
+          "title": "Half Marathon · 21.1 km",
+          "date": "19 July 2026",
+          "extra": "02:01:13"
+        },
+        {
+          "type": "finisher",
+          "org": "Nike Melbourne Marathon",
+          "title": "Full Marathon · 42.2 km",
+          "date": "October 2026",
+          "extra": "04:45:49"
+        },
+        {
+          "type": "finisher",
+          "org": "2XU Half Marathon",
+          "title": "Half Marathon · 21.1 km",
+          "date": "22 November 2026",
+          "extra": "02:22:51"
+        },
+        {
+          "type": "upcoming",
+          "org": "HYROX",
+          "title": "Women's Doubles",
+          "date": "10 December 2026",
+          "extra": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "key": "experience",
+      "name": "Experience",
+      "tone": "navy",
+      "items": [
+        { "type": "experience", "org": "Hindley & Co", "title": "Marketing Part-Time Staff & Interior Architecture Intern", "date": "West Melbourne · 2026" },
+        { "type": "experience", "org": "@kenzozozoy", "title": "Content Creator · Instagram & TikTok", "date": "2024 – present" },
+        { "type": "experience", "org": "The Brownbill Effects", "title": "Marketing · SoDA Accelerator Program", "date": "Swinburne · 2025" },
+        { "type": "experience", "org": "Parliament of Victoria", "title": "Graphic Designer · Learning Media Project", "date": "SoDA Accelerator · 2025" },
+        { "type": "experience", "org": "Estela Studio", "title": "Graphic Freelance Designer", "date": "Melbourne · 2024" },
+        { "type": "experience", "org": "SAVA Associates", "title": "Interior Architecture Intern", "date": "Jakarta · 2023" }
+      ]
+    },
+    {
+      "key": "leadership",
+      "name": "Leadership & involvement",
+      "tone": "slate",
+      "items": [
+        { "type": "service", "org": "Planetshakers", "title": "Photographer & Media · church volunteer", "date": "2024 – present" },
+        { "type": "service", "org": "PPIA Swinburne", "title": "Secretary & Design Supervisor", "date": "2023 – 2024" },
+        { "type": "service", "org": "UPH College Student Council", "title": "Head of Academic Excellence", "date": "Tangerang · 2022 – 2023" }
+      ]
+    }
+  ]
+}

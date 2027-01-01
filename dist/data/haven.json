@@ -1,0 +1,87 @@
+{
+  "heroImage": "/assets/hi/haven-axo.jpg",
+  "heroAlt": "HAVEN exploded axonometric",
+  "rooms": [
+    {
+      "room": "ALU Shared Lounge",
+      "floor": "second floor · private",
+      "galleryIndex": 3,
+      "x": 60,
+      "y": 37.5,
+      "image": "/assets/hi/haven-r3.jpg",
+      "caption": "Second floor assisted & independent living shared lounge designed for gentle daylight and neighbourly conversation."
+    },
+    {
+      "room": "ALU Bedroom Unit",
+      "floor": "second floor · private",
+      "galleryIndex": 4,
+      "x": 42.5,
+      "y": 39.5,
+      "image": "/assets/hi/haven-r9.jpg",
+      "caption": "Warm timber joinery and accessible apartment layouts supporting independence and calm rest."
+    },
+    {
+      "room": "Learning Room",
+      "floor": "first floor · semi-private",
+      "galleryIndex": 7,
+      "x": 58,
+      "y": 51,
+      "image": "/assets/hi/haven-r5.jpg",
+      "caption": "Childcare learning room with natural material accents and visual sightlines to shared circulation."
+    },
+    {
+      "room": "Shared Dining",
+      "floor": "ground floor · semi-public",
+      "galleryIndex": 1,
+      "x": 59.1,
+      "y": 71.9,
+      "image": "/assets/hi/haven-r1.jpg",
+      "caption": "Intergenerational communal dining hall celebrating Asian food culture and family gatherings."
+    },
+    {
+      "room": "Aged Care Lobby",
+      "floor": "ground floor · semi-public",
+      "galleryIndex": 2,
+      "x": 48,
+      "y": 76.5,
+      "image": "/assets/hi/haven-r4.jpg",
+      "caption": "Welcoming reception threshold with timber, red and sage green accents."
+    },
+    {
+      "room": "Exhibition Area",
+      "floor": "ground floor · public",
+      "galleryIndex": 8,
+      "x": 61,
+      "y": 80,
+      "image": "/assets/hi/haven-r7.jpg",
+      "caption": "Public exhibition corridor showcasing resident craft, community stories and seasonal installations."
+    },
+    {
+      "room": "Flexible Makerspace",
+      "floor": "ground floor · public",
+      "galleryIndex": 9,
+      "x": 59.6,
+      "y": 83.3,
+      "image": "/assets/hi/haven-r8.jpg",
+      "caption": "Shared makerspace where older residents and children collaborate on hands-on craft."
+    },
+    {
+      "room": "CC Lobby + Café",
+      "floor": "ground floor · public",
+      "galleryIndex": 5,
+      "x": 71,
+      "y": 77.6,
+      "image": "/assets/hi/haven-r2.jpg",
+      "caption": "Community centre lobby and café opening out to Springvale South street life."
+    },
+    {
+      "room": "Indoor Play Area",
+      "floor": "ground floor · public",
+      "galleryIndex": 6,
+      "x": 76,
+      "y": 80.9,
+      "image": "/assets/hi/haven-r6.jpg",
+      "caption": "Playful, safe indoor play zone integrated beside communal adult sightlines."
+    }
+  ]
+}

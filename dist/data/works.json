@@ -1,0 +1,497 @@
+[
+  {
+    "id": "haven",
+    "category": "interior",
+    "n": "01",
+    "title": "HAVEN",
+    "year": "2026",
+    "sub": "An intergenerational living space for the wellbeing and development of the Asian community in Melbourne",
+    "meta": [
+      ["Year", "2026"],
+      ["Type", "Mixed-use residential (aged care, childcare) & community facility"],
+      ["Project", "Interior Architecture Capstone (Honours)"],
+      ["Site", "55–67 Coomoora Rd, Springvale South VIC"],
+      ["Team", "Individual"]
+    ],
+    "desc": [
+      "As a response to social isolation and the changing needs of ageing Asian migrants in Australia, HAVEN is a capstone project designed as an intergenerational living environment that brings older adults, families, children and the wider community together through assisted and independent living, childcare, a makerspace and communal spaces that support belonging, care and everyday connection.",
+      "Rather than relying on traditional Asian decorations, HAVEN reflects Asian culture through warm timber, red and green tones, and flexible spaces tailored to individual needs. Shared areas such as the makerspace and dining spaces celebrate food, craftsmanship and communal activity in fostering intergenerational connection."
+    ],
+    "thumb": "/assets/hi/haven-r1.jpg",
+    "hi": "/assets/hi/haven-r1.jpg",
+    "banner": {
+      "src": "/assets/hi/haven-poster.jpg",
+      "caption": "Final presentation · 4 × A1 posters"
+    },
+    "gallery": [
+      ["/assets/hi/haven-ext.jpg", "Exterior View from Coomoora Rd"],
+      ["/assets/hi/haven-r1.jpg", "Shared Dining"],
+      ["/assets/hi/haven-r4.jpg", "Aged Care Lobby"],
+      ["/assets/hi/haven-r3.jpg", "ALU Shared Lounge"],
+      ["/assets/hi/haven-r9.jpg", "ALU Bedroom Unit"],
+      ["/assets/hi/haven-r2.jpg", "CC Lobby + Café"],
+      ["/assets/hi/haven-r6.jpg", "Indoor Play Area"],
+      ["/assets/hi/haven-r5.jpg", "Learning Room"],
+      ["/assets/hi/haven-r7.jpg", "Exhibition Area"],
+      ["/assets/hi/haven-r8.jpg", "Flexible Makerspace"],
+      ["/assets/hi/haven-sectpers.jpg", "Sectional Perspective"],
+      ["/assets/hi/haven-axo.jpg", "Exploded Axonometric"],
+      ["/assets/hi/haven-plan1.jpg", "Ground Floor Plan"],
+      ["/assets/hi/haven-plan2.jpg", "First Floor Plan"],
+      ["/assets/hi/haven-plan3.jpg", "Second Floor Plan"],
+      ["/assets/hi/haven-plan4.jpg", "Third Floor Plan"],
+      ["/assets/hi/haven-master.jpg", "Master Plan"],
+      ["/assets/hi/haven-sect-aa.jpg", "Section A-A"],
+      ["/assets/hi/haven-sect-bb.jpg", "Section B-B"],
+      ["/assets/hi/haven-elev12.jpg", "Elevations: South & North"],
+      ["/assets/hi/haven-elev34.jpg", "Elevations: West & East"],
+      ["/assets/hi/haven-form.jpg", "Building Form & Program"],
+      ["/assets/hi/haven-site.jpg", "Site Analysis: Traffic & Noise"],
+      ["/assets/hi/haven-site2.jpg", "Site Analysis: Context"],
+      ["/assets/hi/haven-concept.jpg", "Concept Development Sketches"]
+    ]
+  },
+  {
+    "id": "cera",
+    "category": "interior",
+    "n": "02",
+    "title": "CERA",
+    "year": "2026",
+    "award": "Award winning",
+    "sub": "Award-winning (Austaron 2026, Concept Design) reception and café design for The Museum of Handmade",
+    "meta": [
+      ["Year", "2026"],
+      ["Type", "Hospitality & cultural"],
+      ["Project", "Revitalisation · university assignment"],
+      ["Site", "Buckhurst St, South Melbourne VIC"],
+      ["Team", "Individual"]
+    ],
+    "desc": [
+      "This design focuses on the café and reception areas of my earlier Museum of Handmade project. As the museum displays ceramic artworks, the entrance was revitalised around a spatial narrative inspired by the ceramic pottery process. Curved forms, warm materials, integrated lighting and improved circulation create a more welcoming arrival that reflects the building's identity.",
+      "The project won the Austaron Design Concept Awards 2026. Staron solid surfaces (Sanded Cream, Supreme Natural Bridge and Supreme Downy Cream) run across the reception desk, café counter, banquette seating, cantilevered tables and curved feature elements, thermoformed to follow the organic forms with a seamless finish."
+    ],
+    "video": {
+      "img": "/assets/hi/cera-laptop.jpg",
+      "url": "https://www.instagram.com/reel/DededmcPRQw/",
+      "title": "Animated walk-through video",
+      "text": "A full interior walk-through and concept explanation, posted on my Instagram @kenzozozoy in October 2026."
+    },
+    "thumb": "/assets/hi/cera-r1.jpg",
+    "hi": "/assets/hi/cera-r1.jpg",
+    "gallery": [
+      ["/assets/hi/cera-r1.jpg", "Reception"],
+      ["/assets/hi/cera-r2.jpg", "Banquette Seating"],
+      ["/assets/hi/cera-r3.jpg", "Arrival View"],
+      ["/assets/hi/cera-r4.jpg", "Café Counter"],
+      ["/assets/hi/cera-plan.jpg", "Floor Plan, from the Ground Floor Plan of The Museum of Handmade"],
+      ["/assets/hi/cera-sk2.jpg", "Concept Sketch: The Ceramic Process"],
+      ["/assets/hi/cera-sk1.jpg", "Concept Sketch: Curved Reception Desk"],
+      ["/assets/hi/cera-sk3.jpg", "Concept Sketch: Café Counter & Seating"]
+    ]
+  },
+  {
+    "id": "regent",
+    "category": "interior",
+    "n": "03",
+    "title": "REGENT",
+    "year": "2024",
+    "sub": "A revitalisation of the Regent Station precinct through Crime Prevention Through Environmental Design (CPTED) principles",
+    "meta": [
+      ["Year", "2024"],
+      ["Type", "Transport & public infrastructure"],
+      ["Project", "Interior architecture design exploration · urban revitalisation"],
+      ["Site", "Reservoir, Melbourne VIC"],
+      ["Team", "Individual"]
+    ],
+    "desc": [
+      "The Regent Station redevelopment applies CPTED principles to turn an underused, unsafe and poorly maintained site into an accessible, sustainable and welcoming public space. Better lighting, clear circulation, tactile paving, accessible ramps, communal stairs and careful housing orientation improve safety, inclusivity and connectivity with durable, low-maintenance materials.",
+      "I activated the site with a café, street library, gym, playground and communal seating, plus two apartment buildings with parking. Community-built sculptures and intuitive spatial transitions add emotional touches, turning the station into a welcoming, continuously engaging public space."
+    ],
+    "thumb": "/assets/hi/regent-r1.jpg",
+    "hi": "/assets/hi/regent-r1.jpg",
+    "banner": {
+      "src": "/assets/hi/regent-spread.jpg",
+      "caption": ""
+    },
+    "gallery": [
+      ["/assets/hi/regent-r1.jpg", "Playground & Communal Garden"],
+      ["/assets/hi/regent-aerial.jpg", "Aerial View"],
+      ["/assets/hi/regent-r5.jpg", "Precinct View"],
+      ["/assets/hi/regent-r6.jpg", "Street View"],
+      ["/assets/hi/regent-r2.jpg", "Station Plaza"],
+      ["/assets/hi/regent-r3.jpg", "Community-built Sculpture"],
+      ["/assets/hi/regent-r4.jpg", "Café Interior"],
+      ["/assets/hi/regent-cpted.jpg", "CPTED Circulation Sketch"],
+      ["/assets/hi/regent-existing.jpg", "Existing Condition"],
+      ["/assets/hi/regent-proposed.jpg", "Proposed Design"],
+      ["/assets/hi/regent-master.jpg", "Master Plan"],
+      ["/assets/hi/regent-north.jpg", "North Apartment"],
+      ["/assets/hi/regent-south.jpg", "South Apartment"],
+      ["/assets/hi/regent-bedrooms.jpg", "Typical Bedroom Plans"],
+      ["/assets/hi/regent-elev.jpg", "Elevations"]
+    ]
+  },
+  {
+    "id": "pavillion",
+    "category": "interior",
+    "n": "04",
+    "title": "THE PAVILLION",
+    "year": "2024",
+    "sub": "A two-storey steel-framed pavilion designed for Robert Owen's exhibition, workshop and residential space",
+    "meta": [
+      ["Year", "2024"],
+      ["Type", "Cultural & exhibition pavilion"],
+      ["Project", "Construction & material performance"],
+      ["Site", "Heide Museum of Modern Art, Bulleen VIC"],
+      ["Team", "Kenza Madeline Karly, Thao Huong Ngo, Lachlan Robert"]
+    ],
+    "desc": [
+      "The Robert Owen Pavilion is a two-storey project at Heide Museum of Modern Art. It combines exhibition, workshop and residential functions within a compact 14 × 9 m footprint: an exhibition area on the ground floor, and a creative workshop and compact living space above.",
+      "Rather than focusing only on architectural design, the project explores steel structural systems and material performance: a steel-framed structure, double-glazed façade and gently sloped roof, with detailing that builds practical knowledge of how materials interact for stability, durability and buildability.",
+      "Although this was a group project, the drawings shown here were drawn by me."
+    ],
+    "thumb": "/assets/hi/pav-axo.jpg",
+    "hi": "/assets/hi/pav-axo.jpg",
+    "contain": true,
+    "note": "The drawings shown here are a curated selection from the full drawing package.",
+    "gallery": [
+      ["/assets/hi/pav-axo.jpg", "Building Axonometric"],
+      ["/assets/hi/pav-elev.jpg", "Elevation"],
+      ["/assets/hi/pav-plans.jpg", "Plans: Ground & First Floor"],
+      ["/assets/hi/pav-sections.jpg", "Sections A & B"],
+      ["/assets/hi/pav-details.jpg", "Construction Details"],
+      ["/assets/hi/pav-kitchen.jpg", "Kitchenette Plan & Elevations"],
+      ["/assets/hi/pav-materials.jpg", "Material Palette: Exterior & Interior"],
+      ["/assets/hi/pav-site.jpg", "Site Analysis"]
+    ]
+  },
+  {
+    "id": "hydrasol",
+    "category": "interior",
+    "n": "05",
+    "title": "HYDRASOL CANOPY",
+    "year": "2024",
+    "sub": "A sustainable canopy exploring ESD principles through parametric design and performance simulations in Grasshopper",
+    "meta": [
+      ["Year", "2024"],
+      ["Type", "Sustainable architecture · canopy design"],
+      ["Project", "Parametric architectural feature"],
+      ["Site", "Harbour Esplanade, Docklands VIC"],
+      ["Team", "Individual"]
+    ],
+    "desc": [
+      "HydraSol Canopy is an ESD-focused communal structure for Docklands that combines shade, solar energy generation and rainwater collection in one system. The umbrella-like canopy integrates flexible solar panels and water channels to create a more self-sustaining, climate-responsive public space.",
+      "Grasshopper simulations were used to test and optimise its environmental performance."
+    ],
+    "thumb": "/assets/work/pf_hydrasol.jpg",
+    "hi": "/assets/hi/hydrasol-b1.jpg",
+    "contain": true,
+    "gallery": [
+      ["/assets/hi/hydrasol-b1.jpg", "Final Design"],
+      ["/assets/hi/hydrasol-b2.jpg", "Final Design Performance"],
+      ["/assets/hi/hydrasol-b3.jpg", "Storyboard"]
+    ]
+  },
+  {
+    "id": "scope",
+    "category": "graphics",
+    "n": "06",
+    "title": "321 SCOPE",
+    "year": "2023",
+    "sub": "A branding design for 321 Scope, a care centre for kids with Down syndrome",
+    "meta": [
+      ["Year", "2023"],
+      ["Type", "Branding & visual identity"],
+      ["Project", "High school interior project"],
+      ["Team", "Individual"]
+    ],
+    "desc": [
+      "A playful, caring identity for 321 Scope, a care centre for children with Down syndrome: a logo built around the number 21 and the idea of looking ahead, illustrated mascots of the kids, and a colourful infographic system. It was designed alongside the centre's interior as part of my high school interior project."
+    ],
+    "thumb": "/assets/hi/g-scope-promo.jpg",
+    "hi": "/assets/hi/g-scope-promo.jpg",
+    "gallery": [
+      ["/assets/hi/g-scope-objective.jpg", "Background: Objective"],
+      ["/assets/hi/g-scope-logo.jpg", "Logo & Name"],
+      ["/assets/hi/g-scope-logofeat.jpg", "Logo Features & Positions"],
+      ["/assets/hi/g-scope-promo.jpg", "Promotional Tools"],
+      ["/assets/hi/g-scope-character.jpg", "Background: Characteristics"],
+      ["/assets/hi/g-scope-eval.jpg", "Evaluation: Google Form"]
+    ]
+  },
+  {
+    "id": "parliament",
+    "category": "graphics",
+    "n": "07",
+    "title": "PORTABLE PARLIAMENT",
+    "year": "2025",
+    "sub": "Learning media design for the Parliament of Victoria",
+    "meta": [
+      ["Year", "2025"],
+      ["Client", "Parliament of Victoria"],
+      ["Program", "SoDA Accelerator Program, Swinburne"],
+      ["Role", "Graphic designer, learning media project"]
+    ],
+    "desc": [
+      "Through Swinburne's SoDA Accelerator Program, I worked as a graphic designer on a learning media project for the Parliament of Victoria: a portable parliament that brings the chamber experience to students, with graphics that make the space bold, friendly and easy to understand."
+    ],
+    "thumb": "/assets/hi/g-parl-render.jpg",
+    "hi": "/assets/hi/g-parl-render.jpg",
+    "gallery": [
+      ["/assets/hi/g-parl-render.jpg", "Exhibition Render & Views"],
+      ["/assets/hi/g-parl-panels.jpg", "Front & Side Panel Graphics"]
+    ]
+  },
+  {
+    "id": "gacplan",
+    "category": "graphics",
+    "n": "08",
+    "title": "GACPLAN",
+    "year": "2023",
+    "sub": "A UI/UX prototype for a study-planner app, designed in Figma",
+    "meta": [
+      ["Year", "2023"],
+      ["Type", "UI/UX prototype"],
+      ["Tool", "Figma"],
+      ["Team", "Individual"]
+    ],
+    "desc": [
+      "GACPLAN is a study-planner app prototype with a playful brand: a bubbly logo, avatars students can unlock, notes, flashcards, a time tracker and a planner. I designed the identity, colour system and every screen in Figma."
+    ],
+    "thumb": "/assets/hi/g-gac-app.jpg",
+    "hi": "/assets/hi/g-gac-app.jpg",
+    "contain": true,
+    "gallery": [
+      ["/assets/hi/g-gac-app.jpg", "Logo & App Screens"],
+      ["/assets/hi/g-gac-screens.jpg", "Planner Screens & Branding"]
+    ]
+  },
+  {
+    "id": "jersey",
+    "category": "graphics",
+    "n": "09",
+    "title": "EAGLES JERSEY",
+    "year": "2023",
+    "sub": "Basketball jersey design for the UPH College team",
+    "meta": [
+      ["Year", "2023"],
+      ["Type", "Apparel graphics"],
+      ["Client", "UPH College basketball team"],
+      ["Team", "Individual"]
+    ],
+    "desc": [
+      "Home and away basketball jerseys for the UPH College Eagles, with a gradient wing motif running down the sides and a clean front for the team name and number."
+    ],
+    "thumb": "/assets/hi/g-jersey.jpg",
+    "hi": "/assets/hi/g-jersey.jpg",
+    "contain": true,
+    "gallery": [
+      ["/assets/hi/g-jersey.jpg", "Eagles Jersey Design"],
+      ["/assets/hi/g-jersey-court.jpg", "On Court"],
+      ["/assets/hi/g-jersey-photos.jpg", "The Design: Real Life Photographs"],
+      ["/assets/hi/g-jersey-graphics.jpg", "Jersey Graphics"]
+    ]
+  },
+  {
+    "id": "photo",
+    "category": "photo",
+    "n": "10",
+    "title": "INTERIOR PHOTOGRAPHY",
+    "year": "2024 – 2026",
+    "sub": "Freelance interior photography focused on composition, lighting and showcasing the project",
+    "meta": [
+      ["Year", "2024 – 2026"],
+      ["Type", "Interior photography"],
+      ["Project", "Freelance"],
+      ["Team", "Individual"]
+    ],
+    "desc": [
+      "I work as a freelance photographer, capturing a variety of subjects and occasions, including interior architecture projects, with a focus on composition, lighting and showcasing the space."
+    ],
+    "thumb": "/assets/hi/int-photo-8.jpg",
+    "hi": "/assets/hi/int-photo-8.jpg",
+    "gallery": [
+      ["/assets/hi/int-photo-1.jpg", "Real interior project photography"],
+      ["/assets/hi/int-photo-2.jpg", "Real interior project photography"],
+      ["/assets/hi/int-photo-3.jpg", "Real interior project photography"],
+      ["/assets/hi/int-photo-4.jpg", "Real interior project photography"],
+      ["/assets/hi/int-photo-5.jpg", "Real interior project photography"],
+      ["/assets/hi/int-photo-8.jpg", "Real interior project photography"],
+      ["/assets/hi/int-photo-7.jpg", "Real interior project photography"],
+      ["/assets/hi/int-photo-6.jpg", "Real interior project photography"],
+      ["/assets/hi/int-photo-9.jpg", "Real interior project photography"]
+    ]
+  },
+  {
+    "id": "event",
+    "category": "photo",
+    "n": "11",
+    "title": "EVENT PHOTOGRAPHY",
+    "year": "2024 – present",
+    "sub": "Church and event media for Planetshakers: worship, conferences and Sunday services",
+    "meta": [
+      ["Year", "2024 – present"],
+      ["Type", "Event photography"],
+      ["Project", "Volunteer · Planetshakers Church"],
+      ["Team", "Media team"]
+    ],
+    "desc": [
+      "I regularly serve in the photography ministry at Planetshakers Church, capturing meaningful moments of praise, worship and fellowship during Sunday services, conferences and events, shot on DSLR and edited in Lightroom Classic."
+    ],
+    "thumb": "/assets/hi/event-1.jpg",
+    "hi": "/assets/hi/event-1.jpg",
+    "gallery": [
+      ["/assets/hi/event-1.jpg", "Planetshakers worship & event media"],
+      ["/assets/hi/event-2.jpg", "Planetshakers worship & event media"],
+      ["/assets/hi/event-3.jpg", "Planetshakers worship & event media"],
+      ["/assets/hi/event-4.jpg", "Planetshakers worship & event media"],
+      ["/assets/hi/event-5.jpg", "Planetshakers worship & event media"],
+      ["/assets/hi/event-6.jpg", "Planetshakers worship & event media"],
+      ["/assets/hi/event-7.jpg", "Planetshakers worship & event media"],
+      ["/assets/hi/event-8.jpg", "Planetshakers worship & event media"],
+      ["/assets/hi/event-9.jpg", "Planetshakers worship & event media"],
+      ["/assets/hi/event-10.jpg", "Planetshakers worship & event media"],
+      ["/assets/hi/event-11.jpg", "Planetshakers worship & event media"]
+    ]
+  },
+  {
+    "id": "grad",
+    "category": "photo",
+    "n": "12",
+    "title": "GRADUATION PHOTOGRAPHY",
+    "year": "2025 – present",
+    "sub": "Graduation portraits and candid moments with graduates, their families and friends",
+    "meta": [
+      ["Year", "2025 – present"],
+      ["Type", "Portrait & event photography"],
+      ["Location", "Melbourne, VIC"],
+      ["Team", "Individual"]
+    ],
+    "note": "More to be updated.",
+    "desc": [
+      "I photograph graduation events in Melbourne, capturing the graduate's moments with family, with friends, or solo."
+    ],
+    "thumb": "/assets/hi/grad-2.jpg",
+    "hi": "/assets/hi/grad-2.jpg",
+    "gallery": [
+      ["/assets/hi/grad-1.jpg", "Graduation photography"],
+      ["/assets/hi/grad-2.jpg", "Graduation photography"],
+      ["/assets/hi/grad-3.jpg", "Graduation photography"],
+      ["/assets/hi/grad-4.jpg", "Graduation photography"],
+      ["/assets/hi/grad-5.jpg", "Graduation photography"],
+      ["/assets/hi/grad-6.jpg", "Graduation photography"],
+      ["/assets/hi/grad-7.jpg", "Graduation photography"],
+      ["/assets/hi/grad-8.jpg", "Graduation photography"]
+    ]
+  },
+  {
+    "id": "food",
+    "category": "content",
+    "n": "13",
+    "title": "FOOD & PLACES",
+    "year": "2025 – 2026",
+    "sub": "Melbourne recommendations people save as guides, with the dish, the price and the address on screen",
+    "meta": [
+      ["Platform", "TikTok, Instagram"],
+      ["Best", "391K views · 6.5K saves"],
+      ["Together", "1.75M views from six videos"]
+    ],
+    "desc": [
+      "Every video follows the same recipe: the food in the first second, then the name, price per dish and address on screen, then my honest take. That's why viewers save them and tag friends."
+    ],
+    "thumb": "/assets/posts/tt_7468854765410176261.jpg",
+    "hi": "/assets/posts/tt_7468854765410176261.jpg",
+    "pillar": "food",
+    "posts": [
+      { "thumb": "/assets/posts/tt_7468854765410176261.jpg", "views": "391K views", "title": "$25 KBBQ buffet, CBD", "url": "https://www.tiktok.com/@kenzozozoy/video/7468854765410176261" },
+      { "thumb": "/assets/posts/tt_7545033356438801720.jpg", "views": "376K views", "title": "Food recommendations", "url": "https://www.tiktok.com/@kenzozozoy/video/7545033356438801720" },
+      { "thumb": "/assets/posts/tt_7585201639133433096.jpg", "views": "332K views", "title": "Waroeng SS", "url": "https://www.tiktok.com/@kenzozozoy/video/7585201639133433096" },
+      { "thumb": "/assets/posts/tt_7507841127047793925.jpg", "views": "299K views", "title": "Cheap Thai, daily specials", "url": "https://www.tiktok.com/@kenzozozoy/video/7507841127047793925" },
+      { "thumb": "/assets/posts/tt_7597096228568010002.jpg", "views": "184K views", "title": "Indonesian snacks shop", "url": "https://www.tiktok.com/@kenzozozoy/video/7597096228568010002" },
+      { "thumb": "/assets/posts/tt_7611831070199123208.jpg", "views": "172K views", "title": "Late-opening cafe", "url": "https://www.tiktok.com/@kenzozozoy/video/7611831070199123208" }
+    ]
+  },
+  {
+    "id": "arch",
+    "category": "content",
+    "n": "14",
+    "title": "ARCHITECTURE STUDENT",
+    "year": "2026",
+    "sub": "Student life, design tutorials and model making, made by someone who has lived every deadline",
+    "meta": [
+      ["Platform", "Instagram Reels"],
+      ["Best", "260K views · 26K likes"],
+      ["Together", "1.07M views in six weeks"]
+    ],
+    "desc": [
+      "Humour earns the reach, tutorials earn the saves, and process videos show the craft behind the degree."
+    ],
+    "thumb": "/assets/fr_model.jpg",
+    "hi": "/assets/fr_model.jpg",
+    "pillar": "student life",
+    "posts": [
+      { "thumb": "/assets/posts/cl_DXdeI18D--7.jpg", "views": "260K views", "title": "Never done till I graduate", "url": "https://www.instagram.com/p/DXdeI18D--7/" },
+      { "thumb": "/assets/posts/cl_DXlh1epj2Br.jpg", "views": "194K views", "title": "InDesign tutorial", "url": "https://www.instagram.com/p/DXlh1epj2Br/" },
+      { "thumb": "/assets/posts/cl_DXJo7jID1Du.jpg", "views": "170K views", "title": "Model making", "url": "https://www.instagram.com/p/DXJo7jID1Du/" },
+      { "thumb": "/assets/posts/cl_DWGWekTjxRB.jpg", "views": "165K views", "title": "The architecture-student cycle", "url": "https://www.instagram.com/p/DWGWekTjxRB/" },
+      { "thumb": "/assets/posts/ig_DfHeO4KvUT-.jpg", "views": "120K views", "title": "Model making at a cafe", "url": "https://www.instagram.com/p/DfHeO4KvUT-/" },
+      { "thumb": "/assets/posts/cl_DXtFtS-Dz7j.jpg", "views": "100K views", "title": "Architecture-student struggle", "url": "https://www.instagram.com/p/DXtFtS-Dz7j/" }
+    ]
+  },
+  {
+    "id": "ent",
+    "category": "content",
+    "n": "15",
+    "title": "ENTERTAINMENT",
+    "year": "2025 – 2026",
+    "sub": "Challenges, friends and small spontaneous adventures that people share for fun",
+    "meta": [
+      ["Platform", "Instagram Reels"],
+      ["Best", "1.2M views · 114K likes"],
+      ["Together", "1.53M views"]
+    ],
+    "desc": [
+      "Light, just-for-fun content travels furthest. Testing my twin friends' chemistry became my most-watched video."
+    ],
+    "thumb": "/assets/posts/cl_DcD6BhzPfiZ.jpg",
+    "hi": "/assets/posts/cl_DcD6BhzPfiZ.jpg",
+    "pos": "center 50%",
+    "pillar": "places",
+    "posts": [
+      { "thumb": "/assets/posts/cl_DcPcltxvUo_.jpg", "views": "1.2M views", "title": "Twin friends chemistry challenge", "url": "https://www.instagram.com/p/DcPcltxvUo_/" },
+      { "thumb": "/assets/posts/cl_DW0sWmZD0fx.jpg", "views": "143K views", "title": "Bouldering, scared of heights", "url": "https://www.instagram.com/p/DW0sWmZD0fx/" },
+      { "thumb": "/assets/posts/cl_DUpdLnJDwSF.jpg", "views": "113K views", "title": "A question for the Molly Tea staff", "url": "https://www.instagram.com/p/DUpdLnJDwSF/" },
+      { "thumb": "/assets/posts/cl_DSfCVw7jxog.jpg", "views": "27.3K views", "title": "Randomly walking 10 km", "url": "https://www.instagram.com/p/DSfCVw7jxog/" },
+      { "thumb": "/assets/posts/cl_DRo4mPID-FC.jpg", "views": "20.4K views", "title": "Baking vlog with a friend", "url": "https://www.instagram.com/p/DRo4mPID-FC/" },
+      { "thumb": "/assets/posts/cl_DX1qiHRPhcH.jpg", "views": "7.7K views", "title": "Cooking Indonesian food for 18", "url": "https://www.instagram.com/p/DX1qiHRPhcH/" }
+    ]
+  },
+  {
+    "id": "health",
+    "category": "content",
+    "n": "16",
+    "title": "HEALTH + FITNESS",
+    "year": "2026",
+    "sub": "Productive days, marathon running and HYROX training: where my channel is heading",
+    "meta": [
+      ["Milestones", "First half & first full marathon (2026)"],
+      ["Next", "HYROX Women's Doubles"],
+      ["Best", "740K views"]
+    ],
+    "desc": [
+      "Filming my marathon build-up taught me what people want from health content: a story, not a training log."
+    ],
+    "thumb": "/assets/posts/car_DeV94ABjwyi.jpg",
+    "hi": "/assets/posts/car_DeV94ABjwyi.jpg",
+    "pos": "center 85%",
+    "pillar": "fitness",
+    "posts": [
+      { "thumb": "/assets/posts/tt_7518065801123892485.jpg", "views": "740K views", "title": "A productive day in my life", "url": "https://www.tiktok.com/@kenzozozoy/video/7518065801123892485" },
+      { "thumb": "/assets/posts/ig_DfMRboPviYs.jpg", "views": "116K views", "title": "Motivational short reel", "url": "https://www.instagram.com/p/DfMRboPviYs/" },
+      { "thumb": "/assets/posts/car_DeV94ABjwyi.jpg", "views": "1.5K likes", "title": "First full marathon", "url": "https://www.instagram.com/p/DeV94ABjwyi/" },
+      { "thumb": "/assets/posts/cl_Da-aW7BvwAO.jpg", "views": "19.4K views", "title": "First half marathon vlog", "url": "https://www.instagram.com/p/Da-aW7BvwAO/" },
+      { "thumb": "/assets/posts/cl_DWatVwBj97o.jpg", "views": "14.6K views", "title": "Butter run challenge", "url": "https://www.instagram.com/p/DWatVwBj97o/" },
+      { "thumb": "/assets/posts/cl_De4OV6tzxa0.jpg", "views": "3.1K views", "title": "Back to HYROX training", "url": "https://www.instagram.com/p/De4OV6tzxa0/" }
+    ]
+  }
+]

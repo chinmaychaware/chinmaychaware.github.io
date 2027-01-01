@@ -1,0 +1,28 @@
+{
+  "topVideos": [
+    { "id": "v1", "title": "Twin friends chemistry challenge", "platform": "IG", "views": 1200000, "category": 2, "pillar": "student life", "thumb": "/assets/posts/cl_DcPcltxvUo_.jpg", "url": "https://www.instagram.com/p/DcPcltxvUo_/" },
+    { "id": "v2", "title": "A productive day in my life", "platform": "TT", "views": 740313, "category": 2, "pillar": "fitness", "thumb": "/assets/posts/tt_7518065801123892485.jpg", "url": "https://www.tiktok.com/@kenzozozoy/video/7518065801123892485" },
+    { "id": "v3", "title": "\"Melbourne salons are a scam\"", "platform": "IG", "views": 407000, "category": 2, "pillar": "places", "thumb": "/assets/posts/cl_DcD6BhzPfiZ.jpg", "url": "https://www.instagram.com/kenzozozoy/" },
+    { "id": "v4", "title": "$25 KBBQ buffet, Melbourne CBD", "platform": "TT", "views": 391235, "category": 0, "pillar": "food", "thumb": "/assets/posts/tt_7468854765410176261.jpg", "url": "https://www.tiktok.com/@kenzozozoy/video/7468854765410176261" },
+    { "id": "v5", "title": "Melbourne food recommendations", "platform": "TT", "views": 375859, "category": 0, "pillar": "food", "thumb": "/assets/posts/tt_7545033356438801720.jpg", "url": "https://www.tiktok.com/@kenzozozoy/video/7545033356438801720" },
+    { "id": "v6", "title": "Waroeng SS sambal spot", "platform": "TT", "views": 331744, "category": 0, "pillar": "food", "thumb": "/assets/posts/tt_7585201639133433096.jpg", "url": "https://www.tiktok.com/@kenzozozoy/video/7585201639133433096" },
+    { "id": "v7", "title": "Cheap Thai with daily specials", "platform": "TT", "views": 299182, "category": 0, "pillar": "food", "thumb": "/assets/posts/tt_7507841127047793925.jpg", "url": "https://www.tiktok.com/@kenzozozoy/video/7507841127047793925" },
+    { "id": "v8", "title": "\"Never done till I graduate\"", "platform": "IG", "views": 260000, "category": 1, "pillar": "student life", "thumb": "/assets/posts/cl_DXdeI18D--7.jpg", "url": "https://www.instagram.com/p/DXdeI18D--7/" },
+    { "id": "v9", "title": "InDesign tutorial", "platform": "IG", "views": 194000, "category": 1, "pillar": "student life", "thumb": "/assets/posts/cl_DXlh1epj2Br.jpg", "url": "https://www.instagram.com/p/DXlh1epj2Br/" },
+    { "id": "v10", "title": "Indonesian snacks shop", "platform": "TT", "views": 184047, "category": 0, "pillar": "places", "thumb": "/assets/posts/tt_7597096228568010002.jpg", "url": "https://www.tiktok.com/@kenzozozoy/video/7597096228568010002" }
+  ],
+  "favourites": [
+    { "id": "cl_DcPcltxvUo_", "title": "Twin friends chemistry challenge", "views": "1.2M", "pillar": "student life", "thumb": "/assets/posts/cl_DcPcltxvUo_.jpg", "url": "https://www.instagram.com/p/DcPcltxvUo_/" },
+    { "id": "tt_7518065801123892485", "title": "A productive day in my life", "views": "740K", "pillar": "fitness", "thumb": "/assets/posts/tt_7518065801123892485.jpg", "url": "https://www.tiktok.com/@kenzozozoy/video/7518065801123892485" },
+    { "id": "tt_7468854765410176261", "title": "$25 KBBQ buffet, CBD", "views": "391K", "pillar": "food", "thumb": "/assets/posts/tt_7468854765410176261.jpg", "url": "https://www.tiktok.com/@kenzozozoy/video/7468854765410176261" },
+    { "id": "cl_DXdeI18D--7", "title": "Never done till I graduate", "views": "260K", "pillar": "student life", "thumb": "/assets/posts/cl_DXdeI18D--7.jpg", "url": "https://www.instagram.com/p/DXdeI18D--7/" },
+    { "id": "cl_DXlh1epj2Br", "title": "InDesign tutorial", "views": "194K", "pillar": "student life", "thumb": "/assets/posts/cl_DXlh1epj2Br.jpg", "url": "https://www.instagram.com/p/DXlh1epj2Br/" },
+    { "id": "cl_DW0sWmZD0fx", "title": "Bouldering, scared of heights", "views": "143K", "pillar": "fitness", "thumb": "/assets/posts/cl_DW0sWmZD0fx.jpg", "url": "https://www.instagram.com/p/DW0sWmZD0fx/" },
+    { "id": "cl_DXJo7jID1Du", "title": "Model making", "views": "170K", "pillar": "student life", "thumb": "/assets/posts/cl_DXJo7jID1Du.jpg", "url": "https://www.instagram.com/p/DXJo7jID1Du/" },
+    { "id": "tt_7585201639133433096", "title": "Waroeng SS", "views": "332K", "pillar": "food", "thumb": "/assets/posts/tt_7585201639133433096.jpg", "url": "https://www.tiktok.com/@kenzozozoy/video/7585201639133433096" },
+    { "id": "ig_DfMRboPviYs", "title": "Motivational short reel", "views": "116K", "pillar": "fitness", "thumb": "/assets/posts/ig_DfMRboPviYs.jpg", "url": "https://www.instagram.com/p/DfMRboPviYs/" },
+    { "id": "cl_Da-aW7BvwAO", "title": "First half marathon vlog", "views": "19.4K", "pillar": "fitness", "thumb": "/assets/posts/cl_Da-aW7BvwAO.jpg", "url": "https://www.instagram.com/p/Da-aW7BvwAO/" },
+    { "id": "cl_DUpdLnJDwSF", "title": "A question for the Molly Tea staff", "views": "113K", "pillar": "places", "thumb": "/assets/posts/cl_DUpdLnJDwSF.jpg", "url": "https://www.instagram.com/p/DUpdLnJDwSF/" },
+    { "id": "tt_7611831070199123208", "title": "Late-opening cafe", "views": "172K", "pillar": "places", "thumb": "/assets/posts/tt_7611831070199123208.jpg", "url": "https://www.tiktok.com/@kenzozozoy/video/7611831070199123208" }
+  ]
+}

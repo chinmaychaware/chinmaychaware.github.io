@@ -1,0 +1,60 @@
+{
+  "title": "Explore a LOD 350 BIM Assembly",
+  "subtitle": "tap a layer dot to inspect each discipline",
+  "layers": [
+    {
+      "room": "UK Roof Systems & Framing",
+      "floor": "level 03 · lod 300–350",
+      "workId": "uk-roofing",
+      "x": 50,
+      "y": 24,
+      "image": "/assets/projects/uk-roofing.svg",
+      "caption": "Architectural roofing systems and construction documentation packages adhering strictly to UK drawing standards and family naming protocols."
+    },
+    {
+      "room": "MEP Ducts & Spatial Clearances",
+      "floor": "level 02 · clash detection",
+      "workId": "clash-detection",
+      "x": 63,
+      "y": 42,
+      "image": "/assets/projects/clash-detection.svg",
+      "caption": "Interdisciplinary Arch vs. MEP coordination in Revit & Navisworks Manage to identify clearances and mitigate on-site clashes."
+    },
+    {
+      "room": "Modular Shell & Parametric Families",
+      "floor": "level 02 · lod 350",
+      "workId": "modular-lod350",
+      "x": 38,
+      "y": 50,
+      "image": "/assets/projects/modular-lod350.svg",
+      "caption": "US-based Modular Housing modeled to LOD 350 with custom parametric Revit families, construction details, and assembly sheets."
+    },
+    {
+      "room": "Scan-to-BIM Point Cloud Core",
+      "floor": "level 01 · existing conditions",
+      "workId": "scan-to-bim",
+      "x": 52,
+      "y": 64,
+      "image": "/assets/projects/scan-to-bim.svg",
+      "caption": "High-precision Scan-to-BIM point cloud-to-Revit conversions for commercial and hospital renovation developments."
+    },
+    {
+      "room": "Working Drawings & Structural Grid",
+      "floor": "ground · sanction & site",
+      "workId": "working-drawings",
+      "x": 61,
+      "y": 78,
+      "image": "/assets/projects/working-drawings.svg",
+      "caption": "Comprehensive architectural working drawings, sanction drawings, and structural alignment coordinated with site contractors."
+    },
+    {
+      "room": "Enscape Client Walkthrough View",
+      "floor": "presentation · review",
+      "workId": "enscape-viz",
+      "x": 36,
+      "y": 74,
+      "image": "/assets/projects/enscape-viz.svg",
+      "caption": "Client-facing 3D walkthroughs, weekly technical design reviews, and presentation decks produced in Enscape, Twinmotion, and Photoshop."
+    }
+  ]
+}
