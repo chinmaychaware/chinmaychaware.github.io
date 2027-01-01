@@ -1,0 +1,29 @@
+/* Design tokens for Kenza Madeline Karly's portfolio */
+:root {
+  --navy: #132339;
+  --maroon: #4a1220;
+  --sky: #d1e7f8;
+  --sky-bar: #b7d2ec;
+  --steel: #8ea6c2;
+  --label: #a9c4df;
+  --ink: #1e1f24;
+  --grey: #6f7480;
+  --line: #edf0f4;
+  --node: #dfe4eb;
+  --paper: #ffffff;
+
+  /* Category & index accent palette */
+  --c1: #6f8a5e;
+  --c2: #7a2e3a;
+  --c3: #8c6a3f;
+  --c4: #d8a93b;
+  --c5: #9b3b50;
+  --c6: #5d4a87;
+  --c7: #8fb6e3;
+  --c8: #4e5f7a;
+
+  --font: "Montserrat", "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+  --gut: clamp(18px, 4vw, 56px);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.3, 1.5, 0.5, 1);
+}

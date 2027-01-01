@@ -1,0 +1,40 @@
+{
+  "intro": "A breakdown of Chinmay Chaware's core BIM delivery, international US/UK documentation standards, and multidisciplinary coordination experience across residential, healthcare, commercial, and modular typologies.",
+  "counters": [
+    {
+      "value": 3,
+      "suffix": "+",
+      "label": "years of architectural & BIM experience",
+      "accent": "navy"
+    },
+    {
+      "value": 350,
+      "suffix": "",
+      "label": "highest LOD modeling & assembly delivery",
+      "accent": "maroon"
+    },
+    {
+      "value": 3,
+      "suffix": "",
+      "label": "architecture & BIM firms (Pune, Ahmedabad, Nagpur)",
+      "accent": "maroon"
+    },
+    {
+      "value": 60,
+      "suffix": "d",
+      "label": "notice period · open to Dubai / UAE",
+      "accent": "navy"
+    }
+  ],
+  "legend": [
+    { "id": 0, "label": "BIM & Scan-to-BIM", "colorVar": "--navy" },
+    { "id": 1, "label": "Coordination & Standards", "colorVar": "--maroon" },
+    { "id": 2, "label": "Visualization & Presentation", "colorVar": "--sky-bar" }
+  ],
+  "pillars": [
+    { "id": "modular", "label": "modular housing" },
+    { "id": "healthcare", "label": "healthcare" },
+    { "id": "commercial", "label": "commercial" },
+    { "id": "residential", "label": "residential" }
+  ]
+}

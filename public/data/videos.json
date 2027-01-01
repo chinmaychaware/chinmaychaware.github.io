@@ -1,0 +1,23 @@
+{
+  "topSkills": [
+    { "id": "s1", "title": "Autodesk Revit (Architecture)", "tag": "LOD 200–350", "level": 96, "category": 0, "pillar": "modular", "thumb": "/assets/projects/modular-lod350.svg" },
+    { "id": "s2", "title": "Scan-to-BIM Point Clouds", "tag": "Revit", "level": 94, "category": 0, "pillar": "healthcare", "thumb": "/assets/projects/scan-to-bim.svg" },
+    { "id": "s3", "title": "Arch vs. MEP Coordination", "tag": "Central Model", "level": 92, "category": 1, "pillar": "commercial", "thumb": "/assets/projects/mep-coordination.svg" },
+    { "id": "s4", "title": "Navisworks Clash Detection", "tag": "RFIs", "level": 90, "category": 1, "pillar": "healthcare", "thumb": "/assets/projects/clash-detection.svg" },
+    { "id": "s5", "title": "US / UK Drawing Standards", "tag": "Docs", "level": 90, "category": 1, "pillar": "residential", "thumb": "/assets/projects/uk-roofing.svg" },
+    { "id": "s6", "title": "Parametric Families & Details", "tag": "LOD 350", "level": 88, "category": 0, "pillar": "modular", "thumb": "/assets/projects/parametric-families.svg" },
+    { "id": "s7", "title": "AutoCAD Working & Sanction Plans", "tag": "CAD", "level": 92, "category": 1, "pillar": "residential", "thumb": "/assets/projects/working-drawings.svg" },
+    { "id": "s8", "title": "Enscape Real-Time Walkthroughs", "tag": "3D", "level": 86, "category": 2, "pillar": "commercial", "thumb": "/assets/projects/enscape-viz.svg" },
+    { "id": "s9", "title": "Twinmotion & Photoshop", "tag": "Visuals", "level": 84, "category": 2, "pillar": "residential", "thumb": "/assets/projects/enscape-viz.svg" }
+  ],
+  "typologyCards": [
+    { "id": "t1", "title": "US Modular Housing · LOD 350", "meta": "Duncan & Ross", "pillar": "modular", "thumb": "/assets/projects/modular-lod350.svg", "workId": "modular-lod350" },
+    { "id": "t2", "title": "Parametric Families & Assembly Sheets", "meta": "Revit LOD 350", "pillar": "modular", "thumb": "/assets/projects/parametric-families.svg", "workId": "parametric-families" },
+    { "id": "t3", "title": "Hospital Renovation Scan-to-BIM", "meta": "Point Cloud → Revit", "pillar": "healthcare", "thumb": "/assets/projects/scan-to-bim.svg", "workId": "scan-to-bim" },
+    { "id": "t4", "title": "Healthcare Arch–MEP Clash Resolution", "meta": "Navisworks Manage", "pillar": "healthcare", "thumb": "/assets/projects/clash-detection.svg", "workId": "clash-detection" },
+    { "id": "t5", "title": "Commercial Scan-to-BIM & Walkthroughs", "meta": "Revit + Enscape", "pillar": "commercial", "thumb": "/assets/projects/mep-coordination.svg", "workId": "mep-coordination" },
+    { "id": "t6", "title": "Commercial Working & Sanction Sets", "meta": "Terrain Design Studio", "pillar": "commercial", "thumb": "/assets/projects/working-drawings.svg", "workId": "working-drawings" },
+    { "id": "t7", "title": "UK Roofing Systems & Protocols", "meta": "Tesla Outsourcing", "pillar": "residential", "thumb": "/assets/projects/uk-roofing.svg", "workId": "uk-roofing" },
+    { "id": "t8", "title": "Residential Decks & Municipal Approvals", "meta": "Enscape + AutoCAD", "pillar": "residential", "thumb": "/assets/projects/enscape-viz.svg", "workId": "enscape-viz" }
+  ]
+}

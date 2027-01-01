@@ -1,0 +1,209 @@
+{
+  "education": [
+    {
+      "degree": "BIM Professional Course",
+      "institution": "Novatr",
+      "period": "2023",
+      "note": "BIM workflows & coordination"
+    },
+    {
+      "degree": "Bachelor of Architecture (B.Arch)",
+      "institution": "Priyadarshini Institute of Architecture & Design Studies",
+      "period": "2017 – 2022",
+      "note": ""
+    }
+  ],
+  "awards": [
+    {
+      "title": "Rising Star Award (2025)",
+      "detail": "Awarded for showcasing remarkable growth, enthusiasm and excellence in my role."
+    }
+  ],
+  "languages": [
+    "English (Professional Working Proficiency)",
+    "Hindi (Fluent)",
+    "Marathi (Native)"
+  ],
+  "experience": [
+    {
+      "org": "Duncan & Ross",
+      "role": "BIM Architect (Promoted from Junior BIM Architect)",
+      "location": "Pune, India",
+      "period": "March 2024 – Present",
+      "highlights": [
+        "Coordinated multidisciplinary BIM models between Architecture and MEP teams, identifying spatial clearances and mitigating on-site construction clashes.",
+        "Executed high-precision Scan-to-BIM point cloud-to-Revit conversions for commercial and hospital renovation developments.",
+        "Modeled US-based Modular Housing projects to LOD 350, developing parametric families, construction details, and assembly sheets.",
+        "Represented the BIM team in weekly client meetings and technical design reviews, managing design modifications and RFIs."
+      ]
+    },
+    {
+      "org": "Tesla Outsourcing Services",
+      "role": "Junior Architect",
+      "location": "Ahmedabad, India",
+      "period": "December 2023 – February 2024",
+      "highlights": [
+        "Modeled architectural roofing systems and construction documentation packages for UK-based projects.",
+        "Adhered strictly to UK drawing standards, layer conventions, and parametric family naming protocols."
+      ]
+    },
+    {
+      "org": "Terrain Design Studio",
+      "role": "Junior Architect",
+      "location": "Nagpur, India",
+      "period": "August 2022 – August 2023",
+      "highlights": [
+        "Drafted comprehensive architectural working drawings, sanction drawings, and 3D design models for commercial and residential developments.",
+        "Coordinated directly with structural engineers, site contractors, and clients to align design intent with structural layout.",
+        "Produced client presentation decks and design proposals for municipal approvals."
+      ]
+    }
+  ],
+  "leadership": [
+    {
+      "org": "Client Design Reviews & RFIs",
+      "role": "BIM Team Representative · Duncan & Ross",
+      "period": "2024 – Present"
+    },
+    {
+      "org": "Site & Structural Alignment",
+      "role": "Coordinator with Structural Engineers & Site Contractors",
+      "period": "2022 – 2023"
+    }
+  ],
+  "skills": [
+    {
+      "key": "bim",
+      "group": "BIM & Design Software",
+      "tools": [
+        { "name": "Autodesk Revit (Architecture)", "usage": "Central models, LOD 200–350 & parametric families", "logo": "/assets/logos/revit.svg", "cls": "" },
+        { "name": "AutoCAD", "usage": "Working drawings, sanction plans & UK layer standards", "svg": "cad", "cls": "" },
+        { "name": "Navisworks Manage", "usage": "Interdisciplinary Arch vs. MEP clash detection", "svg": "navis", "cls": "" },
+        { "name": "Scan-to-BIM Workflows", "usage": "High-precision point cloud-to-Revit conversions", "svg": "scan", "cls": "" },
+        { "name": "LOD 200–350 Delivery", "usage": "US modular assembly sheets & construction details", "svg": "lod", "cls": "" }
+      ]
+    },
+    {
+      "key": "viz",
+      "group": "Visualization",
+      "tools": [
+        { "name": "Enscape", "usage": "Real-time architectural renders & client walkthroughs", "logo": "/assets/logos/enscape.svg", "cls": "full" },
+        { "name": "Twinmotion", "usage": "Interactive 3D scenes & visual presentations", "svg": "twin", "cls": "" },
+        { "name": "Adobe Photoshop", "usage": "Render post-production & presentation boards", "logo": "/assets/logos/ps.svg", "cls": "full" }
+      ]
+    },
+    {
+      "key": "coord",
+      "group": "Coordination & Management",
+      "tools": [
+        { "name": "Interdisciplinary Clash Detection", "usage": "Arch vs. MEP spatial clearance & RFI resolution", "svg": "clash", "cls": "" },
+        { "name": "Client Walkthroughs", "usage": "Weekly client meetings & technical design reviews", "svg": "walk", "cls": "" }
+      ]
+    },
+    {
+      "key": "standards",
+      "group": "Standards & Frameworks",
+      "tools": [
+        { "name": "US / UK Architectural Documentation", "usage": "UK naming protocols, layer conventions & US sheets", "svg": "docs", "cls": "" },
+        { "name": "Modular Construction Frameworks", "usage": "US modular housing assemblies & parametric details", "svg": "mod", "cls": "" }
+      ],
+      "tags": [
+        "Revit Architecture",
+        "AutoCAD",
+        "Navisworks Manage",
+        "Scan-to-BIM",
+        "LOD 200–350",
+        "Arch vs. MEP",
+        "RFIs & Reviews",
+        "US / UK Standards",
+        "Modular Housing",
+        "Sanction Drawings"
+      ]
+    }
+  ],
+  "drawerFolders": [
+    {
+      "key": "awards",
+      "name": "Achievements",
+      "tone": "maroon",
+      "items": [
+        {
+          "type": "achievement",
+          "org": "Duncan & Ross",
+          "title": "Rising Star Award",
+          "date": "2025",
+          "extra": "Showcasing remarkable growth, enthusiasm and excellence in my role."
+        },
+        {
+          "type": "promotion",
+          "org": "Duncan & Ross",
+          "title": "Promoted: Junior BIM Architect → BIM Architect",
+          "date": "Pune, India · 2024 – Present"
+        }
+      ]
+    },
+    {
+      "key": "experience",
+      "name": "Experience",
+      "tone": "navy",
+      "items": [
+        {
+          "type": "experience",
+          "org": "Duncan & Ross",
+          "title": "BIM Architect (Promoted from Junior BIM Architect)",
+          "date": "Pune, India · March 2024 – Present"
+        },
+        {
+          "type": "experience",
+          "org": "Tesla Outsourcing Services",
+          "title": "Junior Architect · UK Roofing & Documentation",
+          "date": "Ahmedabad, India · Dec 2023 – Feb 2024"
+        },
+        {
+          "type": "experience",
+          "org": "Terrain Design Studio",
+          "title": "Junior Architect · Working & Sanction Drawings",
+          "date": "Nagpur, India · Aug 2022 – Aug 2023"
+        }
+      ]
+    },
+    {
+      "key": "education",
+      "name": "Education",
+      "tone": "gold",
+      "items": [
+        {
+          "type": "certification",
+          "org": "Novatr",
+          "title": "BIM Professional Course",
+          "date": "2023"
+        },
+        {
+          "type": "degree",
+          "org": "Priyadarshini Institute of Architecture & Design Studies",
+          "title": "Bachelor of Architecture (B.Arch)",
+          "date": "2017 – 2022"
+        }
+      ]
+    },
+    {
+      "key": "profile",
+      "name": "Profile & Relocation",
+      "tone": "slate",
+      "items": [
+        {
+          "type": "availability",
+          "org": "Location & Relocation",
+          "title": "Pune, India · Open to Relocation to Dubai / UAE",
+          "date": "Notice Period: 60 Days"
+        },
+        {
+          "type": "languages",
+          "org": "Languages",
+          "title": "English (Professional) · Hindi (Fluent) · Marathi (Native)",
+          "date": "Indian Nationality"
+        }
+      ]
+    }
+  ]
+}

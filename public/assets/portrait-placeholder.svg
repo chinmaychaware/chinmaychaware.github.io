@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" fill="none">
+  <rect width="400" height="460" fill="#132339"/>
+  <path d="M0 40H400M0 120H400M0 200H400M0 280H400M0 360H400M0 440H400" stroke="#243a59" stroke-width="1"/>
+  <path d="M40 0V460M120 0V460M200 0V460M280 0V460M360 0V460" stroke="#243a59" stroke-width="1"/>
+  <circle cx="200" cy="175" r="72" fill="#1d324f" stroke="#8ea6c2" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="200" cy="154" r="30" fill="#d1e7f8" opacity="0.9"/>
+  <path d="M138 250C138 214 166 196 200 196C234 196 262 214 262 250" fill="#d1e7f8" opacity="0.9"/>
+  <rect x="64" y="308" width="272" height="82" rx="8" fill="#0d192b" stroke="#4a1220" stroke-width="2"/>
+  <text x="200" y="344" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="4" fill="#ffffff">CC · BIM</text>
+  <text x="200" y="370" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="11" font-weight="500" letter-spacing="2" fill="#8ea6c2">PORTRAIT PLACEHOLDER</text>
+</svg>

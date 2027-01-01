@@ -1,0 +1,40 @@
+{
+  "intro": "I started @kenzozozoy for fun, and early this year I began taking it seriously. It has grown into my personal brand and side hustle, built on honest food guides, architecture-student life, entertainment with friends, and now health and productivity.",
+  "counters": [
+    {
+      "value": 1.2,
+      "suffix": "M",
+      "label": "views on my most-watched video",
+      "accent": "navy"
+    },
+    {
+      "value": 5.3,
+      "suffix": "M",
+      "label": "Instagram Reel views",
+      "accent": "maroon"
+    },
+    {
+      "value": 23,
+      "suffix": "",
+      "label": "videos over 100K views",
+      "accent": "maroon"
+    },
+    {
+      "value": 8.8,
+      "suffix": "K",
+      "label": "followers across IG & TikTok",
+      "accent": "navy"
+    }
+  ],
+  "legend": [
+    { "id": 0, "label": "Food & places", "colorVar": "--navy" },
+    { "id": 1, "label": "Architecture student", "colorVar": "--maroon" },
+    { "id": 2, "label": "Entertainment & lifestyle", "colorVar": "--sky-bar" }
+  ],
+  "pillars": [
+    { "id": "food", "label": "food" },
+    { "id": "places", "label": "places" },
+    { "id": "student life", "label": "student life" },
+    { "id": "fitness", "label": "fitness" }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Kenza Madeline Karly",
+  "wordmarkRegular": "kenza",
+  "wordmarkBold": "karly",
+  "rolePrimary": "interior architecture (hons)",
+  "roleSecondary": "designer · content creator",
+  "location": "Melbourne, VIC",
+  "availability": "interior · marketing · content",
+  "idCode": "ID · 2026",
+  "greeting": "haihelo!",
+  "introPrompt": "If you have a moment, may I introduce myself?",
+  "portrait": "/assets/hi/portrait-hi.jpg",
+  "portraitAlt": "Portrait of Kenza Madeline Karly",
+  "logo": "/assets/logo_k.png",
+  "cvUrl": "/assets/Kenza-Karly-CV.pdf",
+  "links": {
+    "email": "artnyakenza@gmail.com",
+    "instagram": {
+      "handle": "@kenzozozoy",
+      "url": "https://www.instagram.com/kenzozozoy/"
+    },
+    "linkedin": {
+      "handle": "in/kenzakarly",
+      "url": "https://www.linkedin.com/in/kenzakarly/"
+    }
+  },
+  "bio": [
+    "I'm a 2026 Interior Architecture (Honours) graduate from Swinburne University of Technology, and a Melbourne-based Indonesian content creator. I love to think, design and create, whether it's interior design, graphic design, web design, branding, photography or content.",
+    "Throughout my studies and internship, I've combined spatial thinking and visual storytelling to communicate ideas. My work in media, marketing and content creation has shown me how design can communicate, engage and connect with different audiences.",
+    "I believe creativity goes beyond a single discipline. As a fast learner full of ideas, I love exploring new things, new challenges and new skills."
+  ],
+  "contactCopy": "Open to interior design, social media, content and marketing roles in Melbourne, plus brand partnerships and on-camera work."
+}

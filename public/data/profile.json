@@ -1,0 +1,31 @@
+{
+  "name": "Chinmay Chaware",
+  "wordmarkRegular": "chinmay",
+  "wordmarkBold": "chaware",
+  "rolePrimary": "BIM Architect",
+  "roleSecondary": "Scan-to-BIM · MEP · LOD 350",
+  "location": "Pune, India",
+  "relocation": "Open to Dubai / UAE",
+  "availability": "Dubai / UAE · 60d notice",
+  "nationality": "Indian",
+  "noticePeriod": "60 Days",
+  "idCode": "ID · BIM 350",
+  "greeting": "hello!",
+  "introPrompt": "3+ years delivering BIM modeling, Scan-to-BIM & MEP coordination.",
+  "portrait": "/assets/portrait-placeholder.svg",
+  "portraitAlt": "Chinmay Chaware BIM Architect monogram portrait placeholder",
+  "logo": "/assets/logo_c.svg",
+  "cvUrl": "/assets/Chinmay-Chaware-CV.pdf",
+  "links": {
+    "email": "chinmaychaware321@gmail.com",
+    "phone": "(+91) 7276339225",
+    "phoneHref": "tel:+917276339225",
+    "whatsapp": "https://wa.me/917276339225"
+  },
+  "bio": [
+    "BIM Architect with over 3 years of professional experience delivering architectural modeling, Scan-to-BIM point cloud conversions, and multidisciplinary MEP coordination.",
+    "Proven track record across international projects adhering to US and UK frameworks up to LOD 350, spanning residential, healthcare, commercial, and modular typologies.",
+    "Experienced in leading client-facing design reviews, resolving interdisciplinary model clashes, and managing central Revit models from concept through construction documentation."
+  ],
+  "contactCopy": "Pune, India (Open to Relocation to Dubai / UAE) · Indian Nationality · Notice Period: 60 Days."
+}

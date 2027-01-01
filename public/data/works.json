@@ -1,0 +1,213 @@
+[
+  {
+    "id": "modular-lod350",
+    "category": "bim",
+    "n": "01",
+    "title": "MODULAR HOUSING · LOD 350",
+    "year": "2024 – Present",
+    "award": "LOD 350",
+    "sub": "US-based modular housing modeled to LOD 350 with parametric families, construction details & assembly sheets",
+    "meta": [
+      ["Role", "BIM Architect · Duncan & Ross"],
+      ["Location", "Pune, India (US Framework)"],
+      ["Tools", "Autodesk Revit (Architecture), LOD 350"],
+      ["Scope", "Modular Housing · Parametric Families · Assembly Sheets"]
+    ],
+    "desc": [
+      "Delivered US-based Modular Housing projects up to LOD 350 at Duncan & Ross, developing detailed parametric Revit families, construction details, and factory-ready assembly sheets.",
+      "Managed central Revit models and represented the BIM team in weekly client meetings and technical design reviews, resolving design modifications and RFIs cleanly."
+    ],
+    "thumb": "/assets/projects/modular-lod350.svg",
+    "hi": "/assets/projects/modular-lod350.svg",
+    "contain": true,
+    "note": "Architectural schematic placeholder plate — swap in actual Revit/LOD 350 assembly sheet captures under /assets/projects/.",
+    "gallery": [
+      ["/assets/projects/modular-lod350.svg", "LOD 350 Modular Assembly & Wall Section Schematic"],
+      ["/assets/projects/parametric-families.svg", "Parametric Revit Family & Detail Matrix"],
+["/assets/projects/parametric-familiess.svg", "sParametric Revit Family & Detail Matrix"]
+    ]
+  },
+  {
+    "id": "scan-to-bim",
+    "category": "bim",
+    "n": "02",
+    "title": "HOSPITAL & COMMERCIAL SCAN-TO-BIM",
+    "year": "2024 – Present",
+    "sub": "High-precision point cloud-to-Revit conversions for commercial and hospital renovation developments",
+    "meta": [
+      ["Role", "BIM Architect · Duncan & Ross"],
+      ["Typology", "Healthcare & Commercial Renovation"],
+      ["Workflow", "Scan-to-BIM Point Cloud → Revit"],
+      ["Delivery", "LOD 200–350 As-Built Models"]
+    ],
+    "desc": [
+      "Executed high-precision Scan-to-BIM point cloud-to-Revit conversions for complex commercial and hospital renovation developments at Duncan & Ross.",
+      "Captured accurate existing architectural geometry and service zones from laser scan data to establish reliable central Revit models for downstream MEP coordination."
+    ],
+    "thumb": "/assets/projects/scan-to-bim.svg",
+    "hi": "/assets/projects/scan-to-bim.svg",
+    "contain": true,
+    "note": "Architectural schematic placeholder plate — swap in actual point cloud / Revit comparison renders under /assets/projects/.",
+    "gallery": [
+      ["/assets/projects/scan-to-bim.svg", "Point Cloud to Revit Conversion Workflow"],
+      ["/assets/projects/mep-coordination.svg", "As-Built Healthcare & Commercial Coordination"]
+    ]
+  },
+  {
+    "id": "mep-coordination",
+    "category": "coord",
+    "n": "03",
+    "title": "MULTIDISCIPLINARY ARCH–MEP COORDINATION",
+    "year": "2024 – Present",
+    "award": "Rising Star 2025",
+    "sub": "Central Revit model coordination between Architecture and MEP teams across international projects",
+    "meta": [
+      ["Role", "BIM Architect · Duncan & Ross"],
+      ["Recognition", "Rising Star Award (2025)"],
+      ["Tools", "Autodesk Revit, Navisworks Manage"],
+      ["Focus", "Spatial Clearances · Client Reviews · RFIs"]
+    ],
+    "desc": [
+      "Coordinated multidisciplinary BIM models between Architecture and MEP teams, identifying spatial clearances and mitigating on-site construction clashes before execution.",
+      "Led client-facing technical design reviews, managing model updates, RFI tracking, and central Revit model integrity across residential, healthcare, and modular typologies."
+    ],
+    "thumb": "/assets/projects/mep-coordination.svg",
+    "hi": "/assets/projects/mep-coordination.svg",
+    "contain": true,
+    "note": "Architectural schematic placeholder plate — swap in actual coordination viewports under /assets/projects/.",
+    "gallery": [
+      ["/assets/projects/mep-coordination.svg", "Architecture vs. MEP Spatial Clearance Section"],
+      ["/assets/projects/clash-detection.svg", "RFI & Interdisciplinary Resolution Tracking"]
+    ]
+  },
+  {
+    "id": "clash-detection",
+    "category": "coord",
+    "n": "04",
+    "title": "INTERDISCIPLINARY CLASH DETECTION",
+    "year": "2024 – Present",
+    "sub": "Arch vs. MEP clash detection workflows in Navisworks Manage mitigating on-site conflicts",
+    "meta": [
+      ["Tool", "Navisworks Manage & Revit"],
+      ["Scope", "Clash Matrix · Clearance Checks"],
+      ["Standards", "US & UK BIM Frameworks"],
+      ["Outcome", "Zero On-Site Rework Targets"]
+    ],
+    "desc": [
+      "Ran structured clash detection tests between architectural, structural, and MEP services in Navisworks Manage to pinpoint hard clashes and clearance violations early.",
+      "Documented actionable resolution paths during weekly multidisciplinary coordination calls and client walkthroughs."
+    ],
+    "thumb": "/assets/projects/clash-detection.svg",
+    "hi": "/assets/projects/clash-detection.svg",
+    "contain": true,
+    "note": "Architectural schematic placeholder plate — swap in Navisworks clash reports/screenshots under /assets/projects/.",
+    "gallery": [
+      ["/assets/projects/clash-detection.svg", "Navisworks Manage Clash Detection Matrix"],
+      ["/assets/projects/mep-coordination.svg", "Resolved Service Corridor Clearance"]
+    ]
+  },
+  {
+    "id": "uk-roofing",
+    "category": "standards",
+    "n": "05",
+    "title": "UK ROOFING SYSTEMS & DOC PACKAGES",
+    "year": "Dec 2023 – Feb 2024",
+    "sub": "Architectural roofing systems and construction documentation packages adhering strictly to UK standards",
+    "meta": [
+      ["Role", "Junior Architect · Tesla Outsourcing Services"],
+      ["Location", "Ahmedabad, India (UK Projects)"],
+      ["Standards", "UK Drawing Standards & Layer Conventions"],
+      ["Scope", "Roofing Systems · Parametric Naming Protocols"]
+    ],
+    "desc": [
+      "Modeled detailed architectural roofing systems and produced full construction documentation packages for UK-based projects at Tesla Outsourcing Services.",
+      "Adhered strictly to UK drawing standards, layer conventions, and parametric family naming protocols for seamless consultant handover."
+    ],
+    "thumb": "/assets/projects/uk-roofing.svg",
+    "hi": "/assets/projects/uk-roofing.svg",
+    "contain": true,
+    "note": "Architectural schematic placeholder plate — swap in UK roofing documentation sheets under /assets/projects/.",
+    "gallery": [
+      ["/assets/projects/uk-roofing.svg", "UK Roofing Geometry & Documentation Standards"],
+      ["/assets/projects/parametric-families.svg", "Parametric Family Naming Protocol"]
+    ]
+  },
+  {
+    "id": "working-drawings",
+    "category": "standards",
+    "n": "06",
+    "title": "WORKING & SANCTION DRAWINGS",
+    "year": "Aug 2022 – Aug 2023",
+    "sub": "Comprehensive working drawings, sanction drawings & structural alignment for commercial and residential builds",
+    "meta": [
+      ["Role", "Junior Architect · Terrain Design Studio"],
+      ["Location", "Nagpur, India"],
+      ["Tools", "AutoCAD, 3D Modeling"],
+      ["Coordination", "Structural Engineers & Site Contractors"]
+    ],
+    "desc": [
+      "Drafted comprehensive architectural working drawings, municipal sanction drawings, and 3D design models for commercial and residential developments at Terrain Design Studio.",
+      "Coordinated directly with structural engineers, site contractors, and clients to align design intent with structural layout and buildability."
+    ],
+    "thumb": "/assets/projects/working-drawings.svg",
+    "hi": "/assets/projects/working-drawings.svg",
+    "contain": true,
+    "note": "Architectural schematic placeholder plate — swap in AutoCAD working/sanction drawings under /assets/projects/.",
+    "gallery": [
+      ["/assets/projects/working-drawings.svg", "Architectural Working Drawing & Structural Grid"],
+      ["/assets/projects/enscape-viz.svg", "Client Proposal & Municipal Approval Deck"]
+    ]
+  },
+  {
+    "id": "enscape-viz",
+    "category": "viz",
+    "n": "07",
+    "title": "CLIENT WALKTHROUGHS & 3D VISUALS",
+    "year": "2022 – Present",
+    "sub": "Real-time 3D visualization, client presentation decks & walkthroughs in Enscape, Twinmotion & Photoshop",
+    "meta": [
+      ["Tools", "Enscape, Twinmotion, Adobe Photoshop"],
+      ["Usage", "Client Walkthroughs & Design Reviews"],
+      ["Typologies", "Residential, Commercial & Modular"],
+      ["Deliverables", "Live Walkthroughs & Presentation Decks"]
+    ],
+    "desc": [
+      "Created real-time 3D renders, client presentation decks, and interactive walkthroughs using Enscape, Twinmotion, and Adobe Photoshop.",
+      "Used live visualization directly during weekly client meetings and municipal approval proposals to communicate spatial intent clearly."
+    ],
+    "thumb": "/assets/projects/enscape-viz.svg",
+    "hi": "/assets/projects/enscape-viz.svg",
+    "contain": true,
+    "note": "Architectural schematic placeholder plate — swap in Enscape/Twinmotion renders under /assets/projects/.",
+    "gallery": [
+      ["/assets/projects/enscape-viz.svg", "Real-Time Walkthrough & Lighting Study Plate"],
+      ["/assets/projects/modular-lod350.svg", "Model-to-Render Presentation Workflow"]
+    ]
+  },
+  {
+    "id": "parametric-families",
+    "category": "bim",
+    "n": "08",
+    "title": "PARAMETRIC FAMILIES & ASSEMBLY SHEETS",
+    "year": "2023 – Present",
+    "sub": "Custom parametric Revit families and shop/assembly documentation across LOD 200–350 workflows",
+    "meta": [
+      ["Tools", "Autodesk Revit, Novatr BIM Training"],
+      ["Standards", "US & UK Parametric Naming Protocols"],
+      ["Level", "LOD 200–350"],
+      ["Deliverables", "Families, Details & Assembly Sheets"]
+    ],
+    "desc": [
+      "Engineered clean, lightweight parametric Revit families with strict parameter and naming discipline for international US and UK BIM teams.",
+      "Integrated custom families directly into LOD 350 construction details, schedules, and modular assembly sheets."
+    ],
+    "thumb": "/assets/projects/parametric-families.svg",
+    "hi": "/assets/projects/parametric-families.svg",
+    "contain": true,
+    "note": "Architectural schematic placeholder plate — swap in Revit family editor / schedule screenshots under /assets/projects/.",
+    "gallery": [
+      ["/assets/projects/parametric-families.svg", "Parametric Family Constraint & Assembly Sheet"],
+      ["/assets/projects/uk-roofing.svg", "Standardized Family Naming & Layer Hierarchy"]
+    ]
+  }
+]
